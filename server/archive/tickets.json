@@ -1,0 +1,353 @@
+[
+  {
+    "school": "USC",
+    "price": 150,
+    "seat": "A1",
+    "date": "2025-10-01T18:30:00Z",
+    "allowBid": true,
+    "minPrice": 100,
+    "sport": "Football"
+  },
+  {
+    "school": "UCLA",
+    "price": 180,
+    "seat": "B12",
+    "date": "2025-10-02T19:00:00Z",
+    "allowBid": true,
+    "minPrice": 120,
+    "sport": "Football"
+  },
+  {
+    "school": "UC Berkeley",
+    "price": 120,
+    "seat": "C3",
+    "date": "2025-10-03T20:00:00Z",
+    "allowBid": false,
+    "minPrice": 90,
+    "sport": "Basketball"
+  },
+  {
+    "school": "Oregon",
+    "price": 200,
+    "seat": "D10",
+    "date": "2025-10-04T17:30:00Z",
+    "allowBid": true,
+    "minPrice": 150,
+    "sport": "Football"
+  },
+  {
+    "school": "Arizona",
+    "price": 130,
+    "seat": "E2",
+    "date": "2025-10-05T14:00:00Z",
+    "allowBid": true,
+    "minPrice": 100,
+    "sport": "Football"
+  },
+  {
+    "school": "Colorado",
+    "price": 175,
+    "seat": "F15",
+    "date": "2025-10-06T16:00:00Z",
+    "allowBid": true,
+    "minPrice": 120,
+    "sport": "Basketball"
+  },
+  {
+    "school": "Utah",
+    "price": 160,
+    "seat": "G8",
+    "date": "2025-10-07T18:00:00Z",
+    "allowBid": true,
+    "minPrice": 110,
+    "sport": "Baseball"
+  },
+  {
+    "school": "Stanford",
+    "price": 140,
+    "seat": "H4",
+    "date": "2025-10-08T15:00:00Z",
+    "allowBid": false,
+    "minPrice": 110,
+    "sport": "Football"
+  },
+  {
+    "school": "Notre Dame",
+    "price": 220,
+    "seat": "I5",
+    "date": "2025-10-09T19:30:00Z",
+    "allowBid": true,
+    "minPrice": 170,
+    "sport": "Football"
+  },
+  {
+    "school": "Purdue",
+    "price": 110,
+    "seat": "J11",
+    "date": "2025-10-10T17:00:00Z",
+    "allowBid": true,
+    "minPrice": 80,
+    "sport": "Basketball"
+  },
+  {
+    "school": "Ohio State",
+    "price": 230,
+    "seat": "K9",
+    "date": "2025-10-11T20:00:00Z",
+    "allowBid": true,
+    "minPrice": 190,
+    "sport": "Football"
+  },
+  {
+    "school": "Michigan",
+    "price": 250,
+    "seat": "L7",
+    "date": "2025-10-12T16:00:00Z",
+    "allowBid": false,
+    "minPrice": 220,
+    "sport": "Baseball"
+  },
+  {
+    "school": "Wisconsin",
+    "price": 170,
+    "seat": "M6",
+    "date": "2025-10-13T18:00:00Z",
+    "allowBid": true,
+    "minPrice": 130,
+    "sport": "Basketball"
+  },
+  {
+    "school": "Penn State",
+    "price": 190,
+    "seat": "N2",
+    "date": "2025-10-14T19:00:00Z",
+    "allowBid": true,
+    "minPrice": 150,
+    "sport": "Football"
+  },
+  {
+    "school": "Iowa",
+    "price": 160,
+    "seat": "O14",
+    "date": "2025-10-15T15:30:00Z",
+    "allowBid": false,
+    "minPrice": 130,
+    "sport": "Football"
+  },
+  {
+    "school": "Michigan",
+    "price": 250,
+    "seat": "L7",
+    "date": "2025-10-13T16:00:00Z",
+    "allowBid": false,
+    "minPrice": 220,
+    "sport": "Baseball"
+  },
+  {
+    "school": "Michigan",
+    "price": 260,
+    "seat": "L8",
+    "date": "2025-10-12T19:00:00Z",
+    "allowBid": true,
+    "minPrice": 230,
+    "sport": "Football"
+  },
+  {
+    "school": "Wisconsin",
+    "price": 175,
+    "seat": "M7",
+    "date": "2025-10-14T18:00:00Z",
+    "allowBid": true,
+    "minPrice": 140,
+    "sport": "Basketball"
+  },
+  {
+    "school": "Wisconsin",
+    "price": 180,
+    "seat": "M8",
+    "date": "2025-10-14T20:00:00Z",
+    "allowBid": true,
+    "minPrice": 150,
+    "sport": "Basketball"
+  },
+  {
+    "school": "Wisconsin",
+    "price": 160,
+    "seat": "M9",
+    "date": "2025-10-15T16:30:00Z",
+    "allowBid": false,
+    "minPrice": 120,
+    "sport": "Football"
+  },
+  {
+    "school": "Ohio State",
+    "price": 230,
+    "seat": "K10",
+    "date": "2025-10-11T20:00:00Z",
+    "allowBid": true,
+    "minPrice": 200,
+    "sport": "Baseball"
+  },
+  {
+    "school": "Notre Dame",
+    "price": 210,
+    "seat": "I6",
+    "date": "2025-10-09T19:30:00Z",
+    "allowBid": true,
+    "minPrice": 160,
+    "sport": "Football"
+  },
+  {
+    "school": "Stanford",
+    "price": 145,
+    "seat": "H5",
+    "date": "2025-10-08T15:00:00Z",
+    "allowBid": false,
+    "minPrice": 115,
+    "sport": "Football"
+  },
+  {
+    "school": "Arizona",
+    "price": 140,
+    "seat": "E3",
+    "date": "2025-10-05T14:00:00Z",
+    "allowBid": false,
+    "minPrice": 110,
+    "sport": "Football"
+  },
+  {
+    "school": "Purdue",
+    "price": 120,
+    "seat": "J12",
+    "date": "2025-10-10T17:30:00Z",
+    "allowBid": true,
+    "minPrice": 90,
+    "sport": "Basketball"
+  },
+  {
+    "school": "Oregon",
+    "price": 210,
+    "seat": "D11",
+    "date": "2025-10-04T19:00:00Z",
+    "allowBid": true,
+    "minPrice": 160,
+    "sport": "Football"
+  },
+  {
+    "school": "UC Berkeley",
+    "price": 115,
+    "seat": "C4",
+    "date": "2025-10-03T19:00:00Z",
+    "allowBid": false,
+    "minPrice": 85,
+    "sport": "Baseball"
+  },
+  {
+    "school": "Purdue",
+    "price": 135,
+    "seat": "J14",
+    "date": "2025-10-11T17:00:00Z",
+    "allowBid": false,
+    "minPrice": 100,
+    "sport": "Basketball"
+  },
+  {
+    "school": "Michigan",
+    "price": 270,
+    "seat": "L9",
+    "date": "2025-10-12T14:00:00Z",
+    "allowBid": true,
+    "minPrice": 240,
+    "sport": "Baseball"
+  },
+  {
+    "school": "Texas",
+    "price": 230,
+    "seat": "T1",
+    "date": "2025-10-13T18:30:00Z",
+    "allowBid": true,
+    "minPrice": 190,
+    "sport": "Football"
+  },
+  {
+    "school": "Florida",
+    "price": 220,
+    "seat": "F2",
+    "date": "2025-10-14T15:30:00Z",
+    "allowBid": true,
+    "minPrice": 180,
+    "sport": "Football"
+  },
+  {
+    "school": "Alabama",
+    "price": 260,
+    "seat": "H1",
+    "date": "2025-10-16T19:00:00Z",
+    "allowBid": true,
+    "minPrice": 220,
+    "sport": "Football"
+  },
+  {
+    "school": "Clemson",
+    "price": 250,
+    "seat": "I2",
+    "date": "2025-10-17T18:00:00Z",
+    "allowBid": true,
+    "minPrice": 210,
+    "sport": "Football"
+  },
+  {
+    "school": "LSU",
+    "price": 275,
+    "seat": "J3",
+    "date": "2025-10-18T16:00:00Z",
+    "allowBid": false,
+    "minPrice": 240,
+    "sport": "Baseball"
+  },
+  {
+    "school": "Florida",
+    "price": 215,
+    "seat": "F3",
+    "date": "2025-10-19T17:00:00Z",
+    "allowBid": true,
+    "minPrice": 180,
+    "sport": "Basketball"
+  },
+  {
+    "school": "Alabama",
+    "price": 275,
+    "seat": "H2",
+    "date": "2025-10-20T18:00:00Z",
+    "allowBid": false,
+    "minPrice": 240,
+    "sport": "Football"
+  },
+  {
+    "school": "Texas",
+    "price": 240,
+    "seat": "T3",
+    "date": "2025-10-21T19:30:00Z",
+    "allowBid": true,
+    "minPrice": 210,
+    "sport": "Football"
+  },
+  {
+    "school": "LSU",
+    "price": 265,
+    "seat": "J4",
+    "date": "2025-10-22T20:00:00Z",
+    "allowBid": true,
+    "minPrice": 230,
+    "sport": "Baseball"
+  },
+  {
+    "school": "Clemson",
+    "price": 240,
+    "seat": "I3",
+    "date": "2025-10-23T18:30:00Z",
+    "allowBid": true,
+    "minPrice": 210,
+    "sport": "Football"
+  }
+]

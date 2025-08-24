@@ -1,0 +1,18 @@
+extends template
+
+block content
+    p Hi #{firstName},
+    p Welcome to Rally, we're glad to have you 🎉
+    p Rally is a place where students can buy and sell tickets, books, appliances, electronics, and more!
+    p To guarantee the safety and security of the Rally community, we kindly ask that you verify your USC email address using the link below!
+    table.btn.btn-primary(role='presentation', border='0', cellpadding='0', cellspacing='0')
+        tbody
+            tr
+                td(align='left')
+                    table(role='presentation', border='0', cellpadding='0', cellspacing='0')
+                        tbody
+                            tr
+                                td
+                                    a(href=`${url}`, target='_blank') Verify Email
+    p Thank you, and happy rallying! 🚀
+    p - The Rally Team
